@@ -25,10 +25,11 @@ My current interests include **Backend Development**, **Full-Stack Web Developme
 ## Current Focus
 
 - Building portfolio-quality software projects
-- Backend development with **Go** and **Python**
+- Backend development with **Go** and **Python** 
 - Exploring full-stack development
 - Designing RESTful APIs and understanding backend architecture
 - Writing clean, maintainable code
+- Exploring system programming with **Rust**
 - Strengthening problem-solving and software engineering fundamentals
 
 ---
@@ -144,7 +145,7 @@ Build high-quality portfolio projects, strengthen engineering skills, learn mode
 
 ## Looking For
 
-Software engineering internship (backend / full-stack, Go · Python) and open-source projects to contribute to.
+Software engineering internship (backend / full-stack, Go · Rust · Python) and open-source projects to contribute to.
 
 ---
 
