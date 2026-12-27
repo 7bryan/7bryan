@@ -120,8 +120,9 @@ A lightweight full-stack GitHub analytics dashboard built with **FastAPI** and *
 
 - **Desktop Pet App**: Learning desktop app development using **Tauri**, **Rust**, and **SQLite**.
 - **Full-Stack Web Development**: Building end-to-end web applications with **React**, **TypeScript**, and **FastAPI**.
-- **Backend Architecture**: Deepening system design and RESTful API patterns.
-- **Data Structures & Algorithms**: Continuous problem-solving in C++ and Python.
+- **Backend Architecture**: Deepening system design and RESTful API patterns primarily using **Go** and **Gin**.
+- **Data Structures & Algorithms**: Continuous problem-solving in **C++** and **Python**.
+- **Competitive Programming & Leetcode**: Learning problem solving and coding interview primarily in **C++** and **Python**.
 
 ---
 
